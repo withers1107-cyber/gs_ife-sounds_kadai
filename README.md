@@ -1,4 +1,4 @@
-# Life Sounds
+# LIFE SOUNDS GOOD
 
 生活音を録音・アップロードして、パターンを作成・再生するPHPアプリです。
 
