@@ -1,9 +1,17 @@
 # LIFE SOUNDS GOOD
 
-生活音を録音・アップロードして、パターンを作成・再生するPHPアプリです。
+1.生活音を集めてブックマークし、16ステップのシーケンサーで音楽にできるWebアプリです。 
+MySQL課題として制作しました。
 
-Basic認証
+コーヒードリップの波紋をモチーフに、音が水面に落ちて広がるイメージです。
+
+【Basic認証】
 sounds/1107
+
+<img width="315" height="686" alt="image" src="https://github.com/user-attachments/assets/b5860292-7667-41e6-86f4-cb33d56da937" />
+<img width="312" height="680" alt="image" src="https://github.com/user-attachments/assets/533b01ae-da81-4ae2-b550-391c7dc0f73f" />
+<img width="315" height="677" alt="image" src="https://github.com/user-attachments/assets/03530248-6658-4627-ab72-6e00e5806362" />
+
 
 ## ファイル構成
 
@@ -25,11 +33,6 @@ sounds/1107
 ├── .htaccess           config.php保護・Indexes無効
 └── style.css
 ```
-
-生活音を集めてブックマークし、16ステップのシーケンサーで音楽にできるWebアプリです。 
-MySQL課題として制作しました。
-
-コーヒードリップの波紋をモチーフに、音が水面に落ちて広がるイメージです。
 
 できること
 
