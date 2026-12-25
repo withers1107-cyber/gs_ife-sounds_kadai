@@ -51,7 +51,7 @@ markdown
 
 SQLに外部からの値を渡す処理では、すべてプリペアドステートメント（プレースホルダ）を使用しています。
 
-# 主な使用箇所
+主な使用箇所
 
 * `index.php`（9行目付近）：音声IDによる検索・削除、検索ワードでの絞り込み
 * `sequencer.php`（17行目付近）：パターンIDによる検索
@@ -59,11 +59,9 @@ SQLに外部からの値を渡す処理では、すべてプリペアドステ�
 * `api/pattern.php`（8行目付近）：パターンの検索・削除・追加
 * `upload.php`（38行目付近）：アップロードした音声情報の登録
 
-
 - JavaScript（Web Audio APIでシーケンサーの再生）
 - さくらサーバーにデプロイ、Basic認証でアクセス制限
 
-$stmt = $pdo->prepare('SELECT file_path FROM sounds WHERE id = ?');
 
 
 データベース
