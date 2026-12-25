@@ -1,0 +1,15 @@
+# Local database credentials
+/config.php
+
+# User-uploaded files (keep the directory access rules tracked)
+/uploads/*
+!/uploads/.htaccess
+
+# macOS
+.DS_Store
+
+# Editors and local tooling
+.vscode/
+.idea/
+*.swp
+*.swo

@@ -1,0 +1,5 @@
+# アップロードフォルダではスクリプトを実行させない
+<FilesMatch "\.(php|phtml|phar|cgi|pl|py)$">
+  Require all denied
+</FilesMatch>
+Options -Indexes

@@ -1,0 +1,10 @@
+# config.php への直接アクセスを拒否し、ディレクトリ一覧を無効にする
+<FilesMatch "^config\.php$">
+  Require all denied
+</FilesMatch>
+Options -Indexes
+
+# 無料SSLを有効にしたら、下のコメントを外して https へ寄せる
+# RewriteEngine On
+# RewriteCond %{HTTPS} off
+# RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
